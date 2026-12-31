@@ -19,6 +19,6 @@ jobs:
           
           
       - name: Valider le HTML
-        run: npx --yes dawson tp.html
+        run: npx --yes html-validate tp.html
 
       
